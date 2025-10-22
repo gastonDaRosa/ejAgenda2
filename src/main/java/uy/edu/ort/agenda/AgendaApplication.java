@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 import uy.edu.ort.agenda.dominio.Contacto;
 import uy.edu.ort.agenda.dominio.TipoContacto;
-import uy.edu.ort.agenda.dominio.Usuario;
+import uy.edu.ort.agenda.dominio.UsuarioAgenda;
 import uy.edu.ort.agenda.excepciones.AgendaException;
 import uy.edu.ort.agenda.servicios.fachada.FachadaServicios;
 
@@ -27,9 +27,9 @@ public class AgendaApplication {
 		FachadaServicios.getInstancia().agregarTipoContacto(laboral.getDescripcion());	
 		FachadaServicios.getInstancia().agregarTipoContacto(familiar.getDescripcion());	
 
-		Usuario ana = new Usuario("a", "a", "Ana Perez");
-		Usuario beatriz = new Usuario("b", "b","Beatriz Gomez");
-		Usuario carlos = new Usuario("c", "c","Carlos Lopez");
+		UsuarioAgenda ana = new UsuarioAgenda("a", "a", "Ana Perez");
+		UsuarioAgenda beatriz = new UsuarioAgenda("b", "b","Beatriz Gomez");
+		UsuarioAgenda carlos = new UsuarioAgenda("c", "c","Carlos Lopez");
 
 		ana.getAgenda().agregar(new Contacto("Pedro", "1234-5678", familiar));
 		ana.getAgenda().agregar(new Contacto("Maria", "8765-4321", laboral));

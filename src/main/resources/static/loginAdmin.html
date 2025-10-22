@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login - Agenda</title>
+    <title>Login - Adminitrador</title>
     <link rel="stylesheet" href="agenda.css">
     <script src="vistaWeb.js"></script>
 </head>
@@ -20,7 +20,7 @@
                 <label for="contrasenia">Contraseña:</label>
                 <input type="password" id="contrasenia" name="contrasenia" required>
             </div>
-            <button type="submit" class="btn-acceder">Acceder</button>
+            <button type="submit" class="btn-acceder">Acceder como Administrador</button>
         </form>
     </div>
 </body>
@@ -28,7 +28,7 @@
 <script>
     function acceder(event) {
         event.preventDefault(); // Evita el envío tradicional del formulario
-        submit("acceso/login", serializarFormulario("formLogin"));
+        submit("acceso/loginAdmin", serializarFormulario("formLogin"));
     }
 
     async function mostrar_error(mensaje) {

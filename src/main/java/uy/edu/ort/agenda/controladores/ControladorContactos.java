@@ -14,8 +14,8 @@ import org.springframework.web.bind.annotation.SessionAttribute;
 
 import uy.edu.ort.agenda.dominio.Agenda;
 import uy.edu.ort.agenda.dominio.Contacto;
+import uy.edu.ort.agenda.dominio.Sesion;
 import uy.edu.ort.agenda.dominio.TipoContacto;
-import uy.edu.ort.agenda.dominio.Usuario;
 import uy.edu.ort.agenda.dtos.AgendaDto;
 import uy.edu.ort.agenda.dtos.TipoContactoDto;
 import uy.edu.ort.agenda.excepciones.AgendaException;
@@ -31,12 +31,12 @@ public class ControladorContactos {
     private List<TipoContacto> tiposContacto;
 
      @GetMapping("/vistaConectada")
-    public List<Respuesta> inicializarVista(@SessionAttribute(name = "usuarioAgenda", required = false) Usuario usuario){
-        if (usuario == null) {
+    public List<Respuesta> inicializarVista(@SessionAttribute(name = "sesion", required = false) Sesion sesion){
+        if (sesion == null) {
              // Manejar el caso en que el usuario no está en la sesión pide redireccionar a la página de login
              return Respuesta.lista(new Respuesta("usuarioNoAutenticado", "login.html"));
          }
-        agenda = usuario.getAgenda();    
+        agenda = sesion.getUsuario().getAgenda();    
         return Respuesta.lista(tiposContacto(),agenda());
         
     }

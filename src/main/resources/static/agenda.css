@@ -404,3 +404,53 @@ body.page-gestion-contactos .form-container-fullwidth {
 .busqueda-resultados {
     margin-top: 20px;
 }
+
+/* Estilos para la sección Monitor de actividad (tabla de sesiones) */
+#divListaSesiones {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+#divListaSesiones h3 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+#divListaSesiones table,
+.content #divListaSesiones table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#divListaSesiones th,
+#divListaSesiones td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+#divListaSesiones th {
+    background-color: #f2f2f2;
+    font-weight: 600;
+}
+
+#divListaSesiones tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+#divListaSesiones tr:hover {
+    background-color: #f1f1f1;
+}
+
+#divListaSesiones .acciones-cell {
+    white-space: nowrap;
+}

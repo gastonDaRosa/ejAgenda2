@@ -2,7 +2,7 @@ package uy.edu.ort.agenda.dominio;
 
 import lombok.Getter;
 
-public class Usuario {
+public abstract class Usuario {
     @Getter
     private Agenda agenda;
     @Getter

@@ -18,7 +18,7 @@
 			<iframe id="contenidoFrame" src="gestionContactos.html" frameborder="0"></iframe>
 		</div>
 		<script>
-			urlIniciarVista="/menu/vistaConectada";
+			urlIniciarVista="/menuAgenda/vistaConectada";
 	    	const spnNombreCompleto = document.getElementById("nombreCompleto");
 			
 			function cargarContenido(pagina) {
@@ -26,7 +26,7 @@
 			}
 			
 			function logout() {
-				submit("/menu/logout", null);
+				submit("/acceso/logoutAgenda", null);
            } 
 
 		   function mostrar_usuarioNoAutenticado(urlDestino){
